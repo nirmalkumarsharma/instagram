@@ -1,0 +1,26 @@
+# Maven target directory
+target/
+dependency-reduced-pom.xml
+
+# Runtime created data directories
+output/
+antigravity_output/
+browser_session/
+.tdlib/
+.download/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Native binaries
+*.dll
+*.so
+*.dylib
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
